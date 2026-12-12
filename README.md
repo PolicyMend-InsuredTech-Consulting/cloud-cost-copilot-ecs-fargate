@@ -12,10 +12,10 @@ infrastructure code; the software is the container image you receive with the su
 
 - **Release zip:** [Releases](../../releases) (each zip has a `.sha256` checksum), also listed under
   Resources on [policymend.tech](https://policymend.tech).
-- **Git:** `git clone --branch v1.0.0 https://github.com/PolicyMend-InsuredTech-Consulting/cloud-cost-copilot-ecs-fargate.git`
+- **Git:** `git clone --branch v1.1.0 https://github.com/PolicyMend-InsuredTech-Consulting/cloud-cost-copilot-ecs-fargate.git`
 
-Check a downloaded zip: `sha256sum -c cloud-cost-copilot-ecs-fargate-1.0.0.zip.sha256`
-(PowerShell: `Get-FileHash cloud-cost-copilot-ecs-fargate-1.0.0.zip` and compare).
+Check a downloaded zip: `sha256sum -c cloud-cost-copilot-ecs-fargate-1.1.0.zip.sha256`
+(PowerShell: `Get-FileHash cloud-cost-copilot-ecs-fargate-1.1.0.zip` and compare).
 
 ## What it creates
 
