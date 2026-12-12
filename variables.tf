@@ -54,9 +54,9 @@ variable "cpu_architecture" {
 
 # --------------------------------------------------------------------------------------- Copilot
 variable "bedrock_model_id" {
-  description = "Bedrock inference profile ID: us. prefix in US regions; eu., apac. or global. elsewhere"
+  description = "Bedrock inference profile ID: us. prefix in US regions; global. (or eu./apac. where offered) elsewhere"
   type        = string
-  default     = "us.anthropic.claude-opus-5-5"
+  default     = "us.amazon.nova-2-lite-v1:0"
 }
 
 variable "bedrock_region" {
