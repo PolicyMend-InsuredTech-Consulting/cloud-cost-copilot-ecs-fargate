@@ -15,6 +15,8 @@ Changed: `bedrock_model_id` now defaults to Amazon Nova 2 Lite (`us.amazon.nova-
 Marketplace subscription and works for accounts billed by AWS India. To keep Claude, set
 `bedrock_model_id = "us.anthropic.claude-opus-5-5"`. Outside the US, use `global.amazon.nova-2-lite-v1:0`.
 
+Docs: `cpu_architecture = "ARM64"` needs an ARM64 image; Cloud Cost Copilot 1.0.0 is x86-64 only.
+
 ## 1.0.0
 
 First release: Cloud Cost Copilot 1.0 as a single AWS Fargate task, with IAM roles, CloudWatch logs, an optional

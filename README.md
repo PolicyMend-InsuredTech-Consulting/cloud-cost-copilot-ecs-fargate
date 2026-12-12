@@ -69,7 +69,7 @@ State is kept locally. For a team, add an S3 backend in `versions.tf`.
 | `api_token_ssm_parameter_arn` | none | Require `Authorization: Bearer <token>` on the API. Create it with `aws ssm put-parameter --type SecureString --name /cloud-cost-copilot/api-token --value $(openssl rand -hex 24)` |
 | `enable_execute_command` | `true` | Port-forward access. ECS Exec needs a writable root filesystem, so `false` makes it read-only; then reach the task through `ingress_cidrs` (for example your VPN range) |
 | `ingress_cidrs` | none | Open port 8080 (plain HTTP) to these networks. Use private ranges and an API token. |
-| `cpu_architecture` | `X86_64` | `ARM64` is about 20% cheaper |
+| `cpu_architecture` | `X86_64` | `ARM64` is about 20% cheaper, but only for image versions built for ARM64. Cloud Cost Copilot 1.0.0 is x86-64 only, so keep `X86_64`: with `ARM64` the task fails to start |
 | `environment` | none | Extra `COPILOT_*` settings for the container, e.g. `{ COPILOT_COST_CACHE_TTL_SECONDS = "7200" }` |
 
 ## Costs (us-east-1, always on)
